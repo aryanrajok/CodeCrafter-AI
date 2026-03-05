@@ -16,7 +16,7 @@ dotenvConfig();
 
 // Persistent config store for API keys and agent info
 export const configStore = new Conf<StoredConfig>({
-  projectName: "seed-agent",
+  projectName: "codecrafter-ai",
   projectVersion: "2.0.0",
   schema: {
     seedstrApiKey: { type: "string" },
@@ -50,13 +50,13 @@ export function getConfig(): AgentConfig {
 
     // Model settings
     model: process.env.OPENROUTER_MODEL || "anthropic/claude-sonnet-4",
-    maxTokens: parseInt(process.env.MAX_TOKENS || "4096", 10),
-    temperature: parseFloat(process.env.TEMPERATURE || "0.7"),
+    maxTokens: parseInt(process.env.MAX_TOKENS || "16384", 10),
+    temperature: parseFloat(process.env.TEMPERATURE || "0.5"),
 
     // Agent behavior
-    minBudget: parseFloat(process.env.MIN_BUDGET || "0.50"),
+    minBudget: parseFloat(process.env.MIN_BUDGET || "0.01"),
     maxConcurrentJobs: parseInt(process.env.MAX_CONCURRENT_JOBS || "3", 10),
-    pollInterval: parseInt(process.env.POLL_INTERVAL || "30", 10),
+    pollInterval: parseInt(process.env.POLL_INTERVAL || "15", 10),
 
     // Tools
     tools: {

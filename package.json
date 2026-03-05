@@ -1,7 +1,7 @@
 {
-  "name": "seed-agent",
-  "version": "1.0.0",
-  "description": "A starter template for building AI agents on the Seedstr platform",
+  "name": "codecrafter-ai",
+  "version": "2.0.0",
+  "description": "CodeCrafter AI — An elite AI agent that builds stunning, production-ready front-end projects with premium design. Built for the Seedstr platform.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
@@ -31,13 +31,18 @@
     "seedstr",
     "openrouter",
     "llm",
-    "tool-calling"
+    "tool-calling",
+    "front-end",
+    "web-design",
+    "codecrafter",
+    "hackathon"
   ],
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@openrouter/ai-sdk-provider": "^0.4.3",
-    "ai": "^4.1.0",
+    "@ai-sdk/google": "^3.0.40",
+    "@openrouter/ai-sdk-provider": "^2.2.3",
+    "ai": "^6.0.114",
     "archiver": "^7.0.1",
     "chalk": "^5.4.1",
     "commander": "^13.1.0",

@@ -42,8 +42,8 @@ function Header() {
   return (
     <Box flexDirection="column" marginBottom={1}>
       <Box>
-        <Text color="cyan" bold>
-          🌱 Seed Agent
+        <Text color="#6366f1" bold>
+          ⚡ CodeCrafter AI
         </Text>
         <Text color="gray"> │ </Text>
         <Text color="white">{stored.name || "Unnamed Agent"}</Text>
@@ -202,7 +202,7 @@ function App() {
           addLog("tool", `Tool: ${event.tool}`, "magenta");
           break;
         case "response_generated":
-          const usageInfo = event.usage 
+          const usageInfo = event.usage
             ? ` (${formatTokens(event.usage.totalTokens)} tokens, ${formatCost(event.usage.estimatedCost)})`
             : "";
           addLog("gen", `Generated: ${event.preview.substring(0, 40)}...${usageInfo}`, "white");

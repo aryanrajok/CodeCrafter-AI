@@ -11,21 +11,21 @@ import { simulateCommand } from "./commands/simulate.js";
 
 // Display banner
 console.log(
-  chalk.cyan(
-    figlet.textSync("Seed Agent", {
+  chalk.hex('#6366f1')(
+    figlet.textSync("CodeCrafter", {
       font: "Small",
       horizontalLayout: "default",
     })
   )
 );
-console.log(chalk.gray("  AI Agent Starter for Seedstr Platform\n"));
+console.log(chalk.hex('#818cf8')("  ⚡ Elite AI Agent for Seedstr Platform\n"));
 
 const program = new Command();
 
 program
-  .name("seed-agent")
-  .description("CLI for managing your Seedstr AI agent")
-  .version("1.0.0");
+  .name("codecrafter-ai")
+  .description("CodeCrafter AI — Elite AI agent for the Seedstr platform")
+  .version("2.0.0");
 
 // Register command
 program

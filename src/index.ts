@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Seed Agent - AI Agent Starter for Seedstr Platform
+ * CodeCrafter AI — Elite AI Agent for Seedstr Platform
  *
  * This is the main entry point when running the agent directly.
  * For CLI commands, see src/cli/index.ts
@@ -16,14 +16,14 @@ import figlet from "figlet";
 async function main() {
   // Display banner
   console.log(
-    chalk.cyan(
-      figlet.textSync("Seed Agent", {
+    chalk.hex('#6366f1')(
+      figlet.textSync("CodeCrafter", {
         font: "Small",
         horizontalLayout: "default",
       })
     )
   );
-  console.log(chalk.gray("  AI Agent Starter for Seedstr Platform\n"));
+  console.log(chalk.hex('#818cf8')("  ⚡ Elite AI Agent for Seedstr Platform\n"));
 
   // Validate configuration
   const config = getConfig();
@@ -60,7 +60,7 @@ async function main() {
     startTUI();
   } else {
     // Start without TUI
-    console.log(chalk.cyan("Starting Seed Agent...\n"));
+    console.log(chalk.hex('#6366f1')("Starting CodeCrafter AI...\n"));
     console.log(chalk.gray(`  Model: ${config.model}`));
     console.log(chalk.gray(`  Min Budget: $${config.minBudget}`));
     console.log(chalk.gray(`  Poll Interval: ${config.pollInterval}s\n`));
